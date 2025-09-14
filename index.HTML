@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HOUSING INF official</title>
+  <meta name="description" content="Nyx Vanguard — Action-RPG horrifique et intense: atmosphère oppressante, factions hostiles et ténèbres lunaires.">
+  <meta name="author" content="Studio Aurora">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{
+      --bg:#050203; --panel:#0a0708; --muted:#9c9c9c; --ghost:#9ef0ff; --accent:#cccccc; --radius:10px;
+      font-family: 'Segoe UI', Roboto, Inter, system-ui, -apple-system;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:linear-gradient(180deg,#000 0%, #2b2b2b 100%);color:#f0f0f0;line-height:1.45}
+
+    .container{max-width:1180px;margin:0 auto;padding:28px}
+
+    header{position:sticky;top:0;background:linear-gradient(180deg,rgba(0,0,0,0.85),transparent);backdrop-filter: blur(6px);padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.05);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#555,#111);display:flex;align-items:center;justify-content:center;font-weight:900;color:#f0f0f0;box-shadow:0 0 20px rgba(200,200,200,0.2)}
+    nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0}
+    nav a{color:var(--muted);text-decoration:none;font-weight:700}
+    .cta{background:linear-gradient(90deg,#ddd,#555);color:#111;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:900;box-shadow:0 0 10px rgba(200,200,200,0.3)}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:26px;align-items:center;padding:44px 0}
+    .hero-card{background:rgba(10,7,8,0.85);padding:28px;border-radius:12px;border:1px solid rgba(255,255,255,0.05);box-shadow:0 0 50px rgba(0,0,0,0.8)}
+    h1{font-size:clamp(30px,4vw,52px);margin:0 0 10px;letter-spacing:0.6px;text-shadow:0 0 8px rgba(200,200,200,0.3)}
+    .lead{color:var(--muted);margin-bottom:18px;font-weight:600}
+    .actions{display:flex;gap:12px}
+
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .feature{background:rgba(255,255,255,0.02);padding:14px;border-radius:8px;border-left:3px solid #aaa}
+    .feature h4{margin:6px 0 6px}
+    .meta{color:var(--muted);font-size:13px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gallery img{width:100%;height:180px;object-fit:cover;border-radius:8px;filter:brightness(0.85) contrast(1.05)}
+    .gallery img:hover{filter:brightness(1) contrast(1.1)}
+
+    section{margin:44px 0}
+    .split{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:start}
+    .card{background:var(--panel);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.05)}
+
+    footer{padding:24px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.05)}
+
+    @media (max-width:980px){.hero,.split{grid-template-columns:1fr} .gallery img{height:140px}}
+
+    .float-cta{position:fixed;right:18px;bottom:18px;background:linear-gradient(90deg,#ddd,#555);padding:12px 14px;border-radius:10px;box-shadow:0 0 20px rgba(200,200,200,0.3);color:#111;font-weight:900;cursor:pointer}
+
+    /* Creepy glitch */
+    .glitch{position:relative;display:inline-block}
+    .glitch::before,.glitch::after{content:attr(data-text);position:absolute;left:0;top:0;opacity:0.6}
+    .glitch::before{color:#fff;transform:translate(2px,-2px)}
+    .glitch::after{color:#666;transform:translate(-2px,2px)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div>
+          <div style="font-weight:900">HOUSING INF</div>
+          <div style="font-size:13px;color:var(--muted)">Action • Enigme • Horreur</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#features">Principale</a></li>
+          <li><a href="#world">Event</a></li>
+          <li><a href="#screens">Discord</a></li>
+          <li><a href="file:///C:/Users/giulp/OneDrive/Desktop/projets%20site%20web/Service%20client.HTML">Service client</a></li>
+        </ul>
+      </nav>
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="cta" href="https://www.roblox.com/games/126544886688585/Housing-alpha">Roblox</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1 class="glitch" data-text="HOUSING">HOUSING</h1>
+        <p class="lead">Lune ensanglantée, couloirs obscurs, murmures numériques. Chaque pas pourrait être ton dernier.</p>
+        <div class="actions">
+          <a class="cta" href="#buy">GamePass</a>
+          <a href="#screens" style="padding:10px 14px;background:transparent;border-radius:8px;border:1px solid rgba(255,255,255,0.05);font-weight:800;color:var(--muted);text-decoration:none">Serveur Discord</a>
+        </div>
+
+        <div class="features" id="features">
+          <div class="feature">
+            <div class="meta">Chapitre 1</div>
+            <h4>The house</h4>
+            <div class="meta">vous apparaisse dans une maison relatiment moderne et vous devez trouvez les clé cacher pour vous échapez.</div>
+          </div>
+          <div class="feature">
+            <div class="meta">Chapitre 2</div>
+            <h4>à venir</h4>
+            <div class="meta"></div>
+          </div>
+          <div class="feature">
+            <div class="meta">Chapitre 3</div>
+            <h4>à venir</h4>
+            <div class="meta"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Sortie prévue</h3>
+          <p class="meta">Fin 2025 — PC & Smartphone</p>
+          <img src="file:///C:/Users/giulp/OneDrive/Documents/capture%20LRPP3/logo/miniature%20HOUSING%20official.png" alt="screenshot" style="width:100%;height:220px;object-fit:cover;border-radius:8px">
+        </div>
+      </aside>
+    </section>
+
+    <section id="world">
+      <div class="split">
+        <div>
+          <h2>Event Hebdomadaire</h2>
+          <p class="lead">Tout les dimanche il y a des event sur le jeux. ça peut être des giveway, des role unique, des avant première ect...</p>
+          <div class="card" style="margin-top:12px">
+            <h3>Ce qui faut faire :</h3>
+            <ul style="margin:10px 0;padding-left:18px;color:var(--muted)">
+              <li><strong>être sur le groupe</strong></li>
+              <li><strong>être sur le discord</strong></li>
+              <li><strong>êtres connecté sur le jeux</strong></li>
+            </ul>
+          </div>
+        </div>
+        <aside class="card">
+          <h3>Personnages</h3>
+          <p><strong>Ayla « Nyx » Meru</strong> — Héroïne tourmentée, poursuivie par ses visions.</p>
+          <p class="meta">Ses choix détermineront si elle sombre ou survit.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="screens">
+      <h2>Discord</h2>
+      <div class="gallery" style="margin-top:12px">
+        <img src="file:///C:/Users/giulp/Downloads/ChatGPT%20Image%2012%20sept.%202025,%2019_27_06.png" alt="capture 1">
+        <img src="file:///C:/Users/giulp/OneDrive/Documents/capture%20LRPP3/logo/image%20HOUSING%201.png" alt="capture 2">
+        <img src="https://images.unsplash.com/photo-1523983303491-3aa64a099431?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=000" alt="capture 3">
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>Actualités</h2>
+      <div class="card">
+        <article>
+          <h4>Alpha horrifique 0.3</h4>
+          <div class="meta">9 septembre 2025</div>
+          <p style="color:var(--muted)">Ajout de créatures nocturnes, ajustement de l'éclairage dynamique et bruits aléatoires pour renforcer la peur.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="buy">
+      <h2>GamePass</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px">
+        <div class="card">
+          <h3>Édition VIP</h3>
+          <p class="meta">Starter pack VIP + Rôle</p>
+          <p style="font-weight:900;font-size:18px">4,99€</p>
+          <a class="cta" href="#">Acheter</a>
+        </div>
+        <div class="card">
+          <h3>Édition Prémium</h3>
+          <p class="meta">Starter pack Prémium + Rôle</p>
+          <p style="font-weight:900;font-size:18px">9,99€</p>
+          <a class="cta" href="#">Acheter</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="float-cta" onclick="openModal()">Voir le trailer</div>
+
+    <div id="modal" class="modal-backdrop" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);align-items:center;justify-content:center" onclick="closeModal(event)">
+      <div class="modal" role="dialog" aria-modal="true" style="background:rgba(10,7,8,0.95);padding:18px;border-radius:10px;max-width:880px;width:94%" onclick="event.stopPropagation()">
+        <h3>Bande-annonce</h3>
+        <div style="position:relative;padding-top:56.25%;background:#000;border-radius:8px;overflow:hidden">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Trailer" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen></iframe>
+        </div>
+        <div style="text-align:right;margin-top:12px"><button onclick="closeModal()" style="padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.1);font-weight:800;color:var(--muted)">Fermer</button></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:900">Studio Aurora</div>
+        <div class="meta">© 2025 — Tous droits réservés</div>
+      </div>
+      <div class="meta">Suivez-nous: X • Discord • Instagram</div>
+    </div>
+  </footer>
+
+  <script>
+    function openModal(){document.getElementById('modal').style.display='flex';document.body.style.overflow='hidden';}
+    function closeModal(){document.getElementById('modal').style.display='none';document.body.style.overflow='auto';}
+  </script>
+
+</body>
+</html>
+
